@@ -175,3 +175,7 @@ angular-personas/      ← Frontend (Angular)
 | Puerto   | 1433          |
 
 > ⚠️ Cambia la contraseña si vas a usar esto en un entorno real
+
+Imagenes:
+
+<img width="738" height="607" alt="image" src="https://github.com/user-attachments/assets/6dae34be-8dc1-40ba-9fcd-f69b91c2de90" />
